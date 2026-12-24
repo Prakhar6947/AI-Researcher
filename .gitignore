@@ -39,3 +39,11 @@ yarn-error.log*
 # typescript
 *.tsbuildinfo
 next-env.d.ts
+# Keep safe env template tracked
+!.env.example
+
+# Editor & OS clutter
+.vscode/
+.idea/
+Thumbs.db
+*.key
